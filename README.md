@@ -59,11 +59,16 @@ Currently at **ConquestOne**, building the observability foundation for a major 
 
 ---
 
-### 📊 GitHub Stats
+### 📊 Stats & Activity
 
 <p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=icarotruta&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=icarotruta&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=icarotruta&theme=dark&hide_border=true&date_format=M%20j%5B,%20Y%5D" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=icarotruta&color=6C3483&style=flat-square&label=Profile+Views" />
+  <img src="https://img.shields.io/github/followers/icarotruta?label=Followers&style=social" />
+  <img src="https://img.shields.io/github/stars/icarotruta?label=Stars&style=social" />
 </p>
 
 ---
